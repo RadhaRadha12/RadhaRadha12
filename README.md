@@ -31,6 +31,12 @@ Other projects: alcohol-detection engine lock (Embedded C), PID maze-solving rob
 |---|---|---|
 | Simulink Fundamentals (self-paced course, 9 h 25 min, 100% complete) | MathWorks | Dec 2026 |
 
+**Job simulations**
+
+| Certificate | Issued by | Date |
+|---|---|---|
+| GE Aerospace Explore Engineering Job Simulation: energy source design and performance; effects of compression and bypass ratio (verification code NGbZQkv3h9tZTYZBz) | Forage | Feb 2024 |
+
 **Competitions & workshops**
 
 | Activity | Organiser | Date |
