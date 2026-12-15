@@ -1,0 +1,26 @@
+# Hi, I'm Madhav Agrawal 👋
+
+**Electrical & Electronics Engineer (B.Tech, JSSATE Noida, 2026), focused on EV Battery Management Systems.**
+
+I work on battery modelling and state estimation in MATLAB/Simulink, embedded firmware and PCB design. I'm looking for an entry-level **EV / BMS Engineer** role.
+
+## 🔋 Featured projects
+
+| Project | What it is | Tools |
+|---|---|---|
+| [3-RC battery model + EKF SOC estimation](https://github.com/RadhaRadha12/soc-ekf-3rc-battery-model) | Final-year group project: 3-RC equivalent-circuit Li-ion model with an Extended Kalman Filter for SOC, plus a two-node thermal model for core temperature | MATLAB, Simulink |
+| [MPPT solar charge controller](https://github.com/RadhaRadha12/mppt-solar-charge-controller) | Arduino Nano based MPPT charge controller: synchronous buck stage with IR2104 gate driver and IRFZ44 MOSFETs | EasyEDA, MATLAB/Simulink |
+| [Rocketry avionics PCB](https://github.com/RadhaRadha12/rocketry-avionics-pcb) | Avionics board for the ISRO rocketry competition: Teensy 4.1, ESP32-CAM and XBee radio | EasyEDA |
+
+Other projects: alcohol-detection engine lock (Embedded C), PID maze-solving robot, GSM emergency calling system.
+
+## 🛠️ Skills
+
+- **Battery & BMS:** SOC estimation, Kalman filtering, equivalent-circuit modelling, Li-ion fundamentals
+- **Embedded:** Embedded C, Arduino (ATmega), STM32, UART / SPI / I2C, PWM, timers
+- **Power electronics & control:** MPPT, DC-DC converters, PID control
+- **Tools:** MATLAB, Simulink, Simscape, Altium Designer, EasyEDA
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/madhav-agrawal-2308a8263)
