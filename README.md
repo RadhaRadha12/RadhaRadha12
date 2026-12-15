@@ -9,12 +9,13 @@ I work on battery modelling and state estimation in MATLAB/Simulink, embedded fi
 | Project | What it is | Tools |
 |---|---|---|
 | [3-RC battery model + EKF SOC estimation](https://github.com/RadhaRadha12/soc-ekf-3rc-battery-model) | Final-year group project: 3-RC equivalent-circuit Li-ion model with an Extended Kalman Filter for SOC, plus a two-node thermal model for core temperature | MATLAB, Simulink |
-| [MPPT solar charge controller](https://github.com/RadhaRadha12/mppt-solar-charge-controller) | Arduino Nano based MPPT charge controller: synchronous buck stage with IR2104 gate driver and IRFZ44 MOSFETs | EasyEDA, MATLAB/Simulink |
+| [MPPT solar charge controller](https://github.com/RadhaRadha12/mppt-solar-charge-controller) | Arduino Nano based MPPT charge controller: synchronous buck stage with IR2104 gate driver and IRFZ44 MOSFETs | EasyEDA, Arduino |
 | [Rocketry avionics PCB](https://github.com/RadhaRadha12/rocketry-avionics-pcb) | Avionics board for the ISRO rocketry competition: Teensy 4.1, ESP32-CAM and XBee radio | EasyEDA |
 | [Smart plant irrigation](https://github.com/RadhaRadha12/smart-plant-irrigation) | Arduino irrigation controller: soil-moisture and DHT11 sensing, relay-driven solenoid valve | Arduino |
 | [Line follower robot](https://github.com/RadhaRadha12/line-follower-robot) | 8-sensor IR array line follower with pivot steering | Arduino |
+| [Alcohol detector (simulation)](https://github.com/RadhaRadha12/alcohol-detector) | MATLAB simulation of an MQ-3 alcohol detector with Arduino alarm and relay-lock logic (simulation only, added Dec 2026) | MATLAB |
 
-Other projects: alcohol-detection engine lock (Embedded C), PID maze-solving robot, GSM emergency calling system.
+Other projects: PID maze-solving robot, GSM emergency calling system.
 
 ## 🛠️ Skills
 
