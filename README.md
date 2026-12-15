@@ -23,6 +23,22 @@ Other projects: alcohol-detection engine lock (Embedded C), PID maze-solving rob
 - **Power electronics & control:** MPPT, DC-DC converters, PID control
 - **Tools:** MATLAB, Simulink, Simscape, Altium Designer, EasyEDA
 
+## 📜 Certifications & competitions
+
+**Battery / EV tooling**
+
+| Certificate | Issued by | Date |
+|---|---|---|
+| Simulink Fundamentals (self-paced course, 9 h 25 min, 100% complete) | MathWorks | Dec 2026 |
+
+**Competitions & workshops**
+
+| Activity | Organiser | Date |
+|---|---|---|
+| 17th International Space Challenge: certificate of participation | Space Faculty | 2024 (certificate Mar 2025) |
+| e-Yantra Robotics Competition (eYRC 2023-24): team participant | e-Yantra, IIT Bombay | 2023 |
+| FPV Drone Workshop: theory, practical sessions and pilot training | Team Albatross 8, JSSATE Noida | Apr 2023 |
+
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/madhav-agrawal-2308a8263)
