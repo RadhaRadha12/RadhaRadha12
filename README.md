@@ -8,7 +8,7 @@ I work on battery modelling and state estimation in MATLAB/Simulink, embedded fi
 
 | Project | What it is | Tools |
 |---|---|---|
-| [3-RC battery model + EKF SOC estimation](https://github.com/RadhaRadha12/soc-ekf-3rc-battery-model) | Final-year group project: 3-RC equivalent-circuit Li-ion model with an Extended Kalman Filter for SOC, plus a two-node thermal model for core temperature | MATLAB, Simulink |
+| [Battery modelling for SOC estimation](https://github.com/RadhaRadha12/soc-ekf-3rc-battery-model) | Final-year group project (in progress): studied equivalent-circuit Li-ion models, coulomb counting and Kalman-filter SOC estimation; Simulink battery-dynamics blocks toward a 3-RC model, with NASA PCoE data | MATLAB, Simulink |
 | [MPPT solar charge controller](https://github.com/RadhaRadha12/mppt-solar-charge-controller) | Arduino Nano based MPPT charge controller: synchronous buck stage with IR2104 gate driver and IRFZ44 MOSFETs | EasyEDA, Arduino |
 | [Rocketry avionics PCB](https://github.com/RadhaRadha12/rocketry-avionics-pcb) | Avionics board for the ISRO rocketry competition: Teensy 4.1, ESP32-CAM and XBee radio | EasyEDA |
 | [Smart plant irrigation](https://github.com/RadhaRadha12/smart-plant-irrigation) | Arduino irrigation controller: soil-moisture and DHT11 sensing, relay-driven solenoid valve | Arduino |
@@ -19,7 +19,7 @@ Other projects: PID maze-solving robot, GSM emergency calling system.
 
 ## 🛠️ Skills
 
-- **Battery & BMS:** SOC estimation, Kalman filtering, equivalent-circuit modelling, Li-ion fundamentals
+- **Battery & BMS:** SOC estimation (coulomb counting, EKF basics), equivalent-circuit modelling, Li-ion fundamentals
 - **Embedded:** Embedded C, Arduino (ATmega), STM32, UART / SPI / I2C, PWM, timers
 - **Power electronics & control:** MPPT, DC-DC converters, PID control
 - **Tools:** MATLAB, Simulink, Simscape, Altium Designer, EasyEDA
