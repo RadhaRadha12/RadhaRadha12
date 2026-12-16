@@ -32,6 +32,12 @@ Other projects: PID maze-solving robot, GSM emergency calling system.
 |---|---|---|
 | Simulink Fundamentals (self-paced course, 9 h 25 min, 100% complete) | MathWorks | Dec 2026 |
 
+**Industrial training**
+
+| Certificate | Issued by | Date |
+|---|---|---|
+| [Vocational / industrial training, Electrical Maintenance Department](certificates/ntpc-dadri-industrial-training-2025.jpg) | NTPC Limited, Dadri | 15 Jul – 14 Aug 2025 |
+
 **Job simulations**
 
 | Certificate | Issued by | Date |
@@ -44,6 +50,7 @@ Other projects: PID maze-solving robot, GSM emergency calling system.
 |---|---|---|
 | 17th International Space Challenge: certificate of participation | Space Faculty | 2024 (certificate Mar 2025) |
 | e-Yantra Robotics Competition (eYRC 2023-24): team participant | e-Yantra, IIT Bombay | 2023 |
+| [AirBot Showdown: Drone Workshop and Competition](certificates/ieee-airbot-drone-workshop-2023.jpg): certificate of participation | IEEE Student Branch, JSSATE Noida | Oct 2023 |
 | FPV Drone Workshop: theory, practical sessions and pilot training | Team Albatross 8, JSSATE Noida | Apr 2023 |
 
 ## 📫 Contact
