@@ -13,7 +13,6 @@ I work on battery modelling and state estimation in MATLAB/Simulink, embedded fi
 | [Rocketry avionics PCB](https://github.com/RadhaRadha12/rocketry-avionics-pcb) | Avionics board for the ISRO rocketry competition: Teensy 4.1, ESP32-CAM and XBee radio | EasyEDA |
 | [Smart plant irrigation](https://github.com/RadhaRadha12/smart-plant-irrigation) | Arduino irrigation controller: soil-moisture and DHT11 sensing, relay-driven solenoid valve | Arduino |
 | [Line follower robot](https://github.com/RadhaRadha12/line-follower-robot) | 8-sensor IR array line follower with pivot steering | Arduino |
-| [Alcohol detector (simulation)](https://github.com/RadhaRadha12/alcohol-detector) | MATLAB simulation of an MQ-3 alcohol detector with Arduino alarm and relay-lock logic (simulation only, added Dec 2026) | MATLAB |
 
 Other projects: PID maze-solving robot, GSM emergency calling system.
 
